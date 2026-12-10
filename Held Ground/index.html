@@ -25,6 +25,7 @@ body {
 #pic{
   margin: 8vh 0 0 10vw;
   width: 65vw;
+  /*Figure out how to add padding if larger...*/
 }
 
 #dx{
@@ -70,6 +71,11 @@ body {
   margin-top: 0;
 }
 
+#form1{
+  padding: 10px;
+  font-size: 26px;
+}
+
 @media (max-width: 1000px) {
   #pic {
     width:100vw;
@@ -91,9 +97,10 @@ body {
   }
 }
 </style>
+
 <body>
     <div id="d0" >
-      <img src="./Phone1.png" id="pic">
+      <img src="./Images/Phone1.png" id="pic">
       <div id="d1">Tell us about a space<br>that is important<br>to you.</div>
       <div id="dx">
         <div id="d2" >Community spaces take many forms, but they are connected by a thread: <b>they bring us together.</b></div>
@@ -110,6 +117,39 @@ body {
       <p>This project is for anyone who has loved a place worth defending, or lost one, including those who have never thought of their local cricket pitch or launderette as political. If reading this reminds you of somewhere, we want to hear about it.</p>
       <p>Our hope is that, woven together, these stories will show that no one is fighting alone, and make it harder for any of these places to be dismissed as disposable. Tell us about a place that means something to you, in whatever format feels right: photos, stories, memories, calls to action. No space is too small. Help us make visible the unseen work, the community histories, the in-between spaces and the fights happening right now.</p>
       <p>We come from a community garden trying to stave off eviction. This project blossomed out of the campaign to defend L'Àgora Juan Andrés Benítez in Barcelona, where we learned that our fight is stronger when it is tied to yours.</p>
-    </div>
+  <div id='form1'>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      These submissions are the first phase of this project. As the project develops and as we hope to build solidarity we may reach out to you... but we won’t give or publish your personal details.<br><br>
+      <input type="hidden" name="access_key" value="54698d49-f31a-4012-95b6-e19475be10a1">
+      <label for="name_place">Name of place:</label><br>
+      <input type="text" name="name_place" required><br>
+      <label for="location">Location (as precise as you feel comfortable):</label><br>
+      <input type="text" name="location" required><br>
+      <label for="message">Tell us about a space that is important to you:</label><br>
+      <textarea name="message" style:"width: 50vw; height: 5vh"required></textarea><br>
+      <div>
+        <label>Upload Files</label>
+        <input type="file" data-advanced="true" name="attachment" style="display:none;" /><br>
+        <script src="https://web3forms.com/client/script.js" async defer></script>
+      </div>
+      <!-- If you would like to attatch any images or other content alongside what you write, you can do so here:<br>
+      <label>File 1</label><br>
+      <input type="file" name="file1" /><br>
+      <label>File 2</label><br>
+      <input type="file" name="file2" /><br>
+      <label>File 3</label><br>
+      <input type="file" name="file3" /><br>
+      <label>File 4</label><br>
+      <input type="file" name="file4" /><br> -->
+      Some personal details<br>
+      <label for="name_respondent">Name:</label><br>
+      <input type="text" name="name_respondent" required><br>
+      <label for="name">Email:</label><br>
+      <input type="email" name="email" required><br>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+  </div>
 </body>
 </html>
