@@ -1,0 +1,150 @@
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #fffde6;
+  font-family: "Times New Roman";
+  color: #582308;
+}
+#d0{
+  position: relative;
+}
+#d1 {
+  position: absolute;
+  top:11%;
+  right: 16%;
+  font-size: 45px;
+  text-align: right;
+  font-family: "Helvetica";
+  letter-spacing: -2px;
+  font-weight: bold;
+}
+#pic{
+  margin: 8vh 0 0 10vw;
+  width: 65vw;
+  /*Figure out how to add padding if larger...*/
+}
+
+#dx{
+  position: absolute;
+  top: 40%;
+  display: flex;
+  font-size: 24px;
+}
+
+#d2 {
+  color: #fffde6;
+  text-align: right;
+  margin: 0% 9% 5% 45%;
+  display: inline;
+  float: left;
+  padding: 0.5%;
+}
+#d3 {
+  /* background-color: #ff9de6;
+  color: #fffde6; */
+  text-align: left;
+  /* font-size: 25px; */
+  margin: 5% 2% 0% 6%;
+  display: inline;
+  float: right;
+  padding: 0.5%;
+
+}
+
+#prmt{
+  margin: 0vh 10vw 0 10vw;
+  background-color: #fffde4;
+  padding: 2%;
+  font-size: 26px;
+}
+
+#prmt p {
+  padding: 10px;
+}
+
+#p1{
+  padding-top: 0;
+  margin-top: 0;
+}
+
+#form1{
+  padding: 10px;
+  font-size: 26px;
+}
+
+#submis{
+  width: 200px;
+}
+
+@media (max-width: 1000px) {
+  #pic {
+    width:100vw;
+    margin: 5vh 0 0 0;
+  }
+  #d1{
+    font-size: 5vw;
+    top: 5vh;
+    right: 5vw;
+  }
+  #prmt{
+    margin: 2vh 3vw 0 3vw;
+    background-color: #fffde4;
+    padding: 2%;
+    font-size: 18px;
+  }
+  #dx{
+    display: none;
+  }
+}
+</style>
+
+<body>
+    <div id="d0" >
+      <img src="./Images/Phone1.png" id="pic">
+      <div id="d1">Tell us about a space<br>that is important<br>to you.</div>
+      <div id="dx">
+        <div id="d2" >Community spaces take many forms, but they are connected by a thread: <b>they bring us together.</b></div>
+        <div id="d3">These are places where <b>community is not just strengthened but made,</b> where neighbours become friends, and movements are seeded.</div>
+      </div>
+    </div>
+
+    <div id="prmt">
+      <p id="p1"><b>A veg patch, a squat, a church basement, a barbershop, a village hall, a centro social, a skatepark, a front room with the door left open.</b></p>
+      <p>Everywhere, people build spaces together out of necessity, out of love, out of belief that other ways of living are possible. Gardens, kitchens and community spaces crop up in occupied lots, in living rooms, in parks and town squares. They grow in cracks, some standing for generations, others on the move, some lost forever.</p>
+      <p>These are places we build to cook and eat together, meet new people and make plans, cool down in the summer heat, send the kids when working late. Where we play, grieve and feel less alone. A neighbour becomes a friend over washing-up, in queues for the same meal, on a shift in the garden.</p>
+      <p>We are sold the idea that political life happens only at the ballot box or at a protest. But where do the ballots get cast, and the banners get painted? What if it really begins here, in the places we build together, where we work out how to share, meet our neighbourhoods' needs and thrive? After all, the Civil Rights Movement was coordinated in church basements; the suffragettes met in living rooms.</p>
+      <p>These spaces are an essential layer of political life, yet they are devalued by systems with the power to snuff them out. They are evicted, demolished, defunded and threatened by banks, governments and corporate landlords. These David-and-Goliath fights can feel hyper-local and lonely: a garden facing a developer, a social centre facing a bank, each one looking like a problem no one else would understand. But so often we are facing the same forces of dispossession wearing different faces.</p>
+      <p>This project is for anyone who has loved a place worth defending, or lost one, including those who have never thought of their local cricket pitch or launderette as political. If reading this reminds you of somewhere, we want to hear about it.</p>
+      <p>Our hope is that, woven together, these stories will show that no one is fighting alone, and make it harder for any of these places to be dismissed as disposable. Tell us about a place that means something to you, in whatever format feels right: photos, stories, memories, calls to action. No space is too small. Help us make visible the unseen work, the community histories, the in-between spaces and the fights happening right now.</p>
+      <p>We come from a community garden trying to stave off eviction. This project blossomed out of the campaign to defend L'Àgora Juan Andrés Benítez in Barcelona, where we learned that our fight is stronger when it is tied to yours.</p>
+  <div id='form1'>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      These submissions are the first phase of this project. As the project develops and as we hope to build solidarity we may reach out to you... but we won’t give or publish your personal details.<br><br>
+      <input type="hidden" name="access_key" value="54698d49-f31a-4012-95b6-e19475be10a1">
+      <label for="name_place">Name of place:</label><br>
+      <input type="text" name="name_place" required><br>
+      <label for="location">Location (as precise as you feel comfortable):</label><br>
+      <input type="text" name="location" required><br>
+      <label>Tell us about a space that is important to you:</label><br>
+      <textarea name="submission" id='submis' required></textarea><br>
+      <div>
+        <label>Upload Files</label>
+        <input type="file" data-advanced="true" name="attachment" style="display:none;" /><br>
+        <script src="https://web3forms.com/client/script.js" async defer></script>
+      </div>
+      Some personal details<br>
+      <label for="name_respondent">Name:</label><br>
+      <input type="text" name="name_respondent" required><br>
+      <label for="name">Email:</label><br>
+      <input type="email" name="email" required><br>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+  </div>
+</body>
+</html>
