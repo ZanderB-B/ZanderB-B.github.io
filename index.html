@@ -14,6 +14,13 @@ body {
   font-family: "Times New Roman";
   color: #582308;
 }
+textarea {
+    width: 80vw;        /* Fills the width of its container */
+    max-width: 1000px;   /* Prevents it from getting too wide */ */
+    height: 150px;      /* Sets a fixed height */
+    /* box-sizing: border-box; /* Ensures padding doesn't add to total width */ */
+  }
+
 #d0{
   position: relative;
 }
@@ -30,6 +37,7 @@ body {
 #pic{
   margin: 8vh 0 0 10vw;
   width: 65vw;
+  /*Figure out how to add padding if larger...*/
 }
 
 #dx{
@@ -81,7 +89,10 @@ body {
 }
 
 #submis{
-  width: 200px;
+  margin-top: 2vh;
+  margin-bottom: 2vh;
+  width: 80vw;
+  height: 30vh;
 }
 
 @media (max-width: 1000px) {
@@ -103,7 +114,12 @@ body {
   #dx{
     display: none;
   }
+  #submis{
+    width: 90vw;
+    height: 60vh;
+  }
 }
+
 </style>
 
 <body>
@@ -133,20 +149,30 @@ body {
       <input type="text" name="name_place" required><br>
       <label for="location">Location (as precise as you feel comfortable):</label><br>
       <input type="text" name="location" required><br>
-      <label>Tell us about a space that is important to you:</label><br>
-      <textarea name="submission" id='submis' required></textarea><br>
-      <div>
-        <label>Upload Files</label>
-        <input type="file" data-advanced="true" name="attachment" style="display:none;" /><br>
-        <script src="https://web3forms.com/client/script.js" async defer></script>
-      </div>
-      Some personal details<br>
+      <br>
+      <label><b>Tell us about a space that is important to you:</b></label><br>
+      Where is this space? How did you find it?<br>
+      Can you tell us about a specific memory or instance you have of this space?<br>
+      Who uses it and what does it do for them?<br>
+      What does it mean to you? Why is it important?<br>
+      <textarea name="submission" id='submis' cols="400"  required></textarea><br>
+
+        <label>Have any photos or leaflets or memorabilia or audio files from this place?</label>
+          <input
+            type="file"
+            data-advanced="true"
+            name="attachment"
+            style=""
+            data-content="<b>Click here to upload them.</b>"/>
+          <script src="https://web3forms.com/client/script.js" async defer></script>
+      <br><br>
+      <b>Some personal details</b><br>
       <label for="name_respondent">Name:</label><br>
       <input type="text" name="name_respondent" required><br>
       <label for="name">Email:</label><br>
       <input type="email" name="email" required><br>
-
-      <button type="submit">Submit</button>
+      <br>
+        <button type="submit">Submit</button>
     </form>
   </div>
   </div>
